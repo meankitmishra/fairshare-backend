@@ -228,9 +228,8 @@ docker run -p 8080:8080 --env-file .env fairshare-backend
 ---
 
 ## Related repositories
-
-- **FairShare Mobile** — the React Native / Expo client (offline-first local DB via Drizzle + expo-sqlite, syncing against this backend). *Separate repository.*
-
+ 
+- **FairShare Mobile** — [`meankitmishra/fairshare-frontend`](https://github.com/meankitmishra/fairshare-frontend) — the React Native / Expo client (offline-first local DB via Drizzle + expo-sqlite, syncing against this backend).
 ## License
 
 TBD.
