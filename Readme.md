@@ -131,7 +131,8 @@ FairShare is built as a dependency-ordered sequence of steps (see the companion 
 **Completed**
 - [x] **Modular monolith scaffold** — 13 bounded modules, `api`/`internal` boundaries enforced via Modulith + ArchUnit, GitHub Actions CI, branch protection.
 - [x] **Infrastructure & observability baseline** — PostgreSQL, Redis, Flyway, S3-compatible storage client, Micrometer/Prometheus metrics, OpenTelemetry tracing, structured JSON logging with trace IDs; **deployed to Railway with CD on merge to `main`**.
-- [x] **Shared kernel — Money, currencies, rounding** — immutable `Money` value object, per-currency precision, largest-remainder distribution 
+- [x] **Shared kernel — Money, currencies, rounding** — immutable `Money` value object, per-currency precision, largest-remainder distribution
+
 **In progress**
 - [ ] **Auth** — email/password, JWT + refresh rotation, verification, password reset, rate limiting, lockout.*(current focus)*
 
